@@ -1,10 +1,10 @@
 import math
 import random
 
-from constants import (ELECTRON_MASS, ELEMENTARY_CHARGE, MIN_LIGHT_WAVE_LENGTH, MAX_LIGHT_WAVE_LENGTH, PLANCK_CONST_EV,
-    SPEED_OF_LIGHT, WORK_FUNCTIONS_EV,)
+from utils.constants import (ELECTRON_MASS, ELEMENTARY_CHARGE, MIN_LIGHT_WAVE_LENGTH, MAX_LIGHT_WAVE_LENGTH, PLANCK_CONST_EV,
+                             SPEED_OF_LIGHT, WORK_FUNCTIONS_EV, )
 from engine.engine_snapshot import EngineSnapshot
-from exceptions import InvalidSimulationParameterError, InvalidMetalError
+from utils.exceptions import InvalidSimulationParameterError, InvalidMetalError
 from models.electron import Electron
 from models.metal import Metal
 from models.photon import Photon

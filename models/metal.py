@@ -1,7 +1,7 @@
 from dataclasses import dataclass, field
 
-from ..constants import (ENERGY_TOLERANCE_EV, EV_TO_JOULE_FACTOR, PLANCK_CONST_EV, PLANCK_CONST_SI, SPEED_OF_LIGHT)
-from ..exceptions import InvalidMetalError
+from utils.constants import (ENERGY_TOLERANCE_EV, EV_TO_JOULE_FACTOR, PLANCK_CONST_EV, PLANCK_CONST_SI, SPEED_OF_LIGHT)
+from utils.exceptions import InvalidMetalError
 
 @dataclass(slots=True)
 class Metal:

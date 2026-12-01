@@ -1,8 +1,8 @@
 from dataclasses import dataclass
 import math
 
-from ..constants import ELECTRON_MASS, ELEMENTARY_CHARGE
-from ..exceptions import InvalidSimulationParameterError
+from utils.constants import ELECTRON_MASS, ELEMENTARY_CHARGE
+from utils.exceptions import InvalidSimulationParameterError
 
 @dataclass(slots=True)
 class Electron:

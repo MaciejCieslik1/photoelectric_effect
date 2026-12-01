@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 
-from ..constants import PLANCK_CONST_EV, SPEED_OF_LIGHT
-from ..exceptions import InvalidSimulationParameterError
+from utils.constants import PLANCK_CONST_EV, SPEED_OF_LIGHT
+from utils.exceptions import InvalidSimulationParameterError
 
 
 @dataclass(slots=True)
