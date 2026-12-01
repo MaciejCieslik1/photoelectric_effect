@@ -23,7 +23,7 @@ class Electron:
         self.was_emitted = self.kinetic_energy > 0.0
 
         energy_j = self.kinetic_energy * ELEMENTARY_CHARGE
-        speed = math.sqrt((2.0 * energy_j) / ELECTRON_MASS)
+        speed = math.sqrt((2.0 * energy_j) / ELECTRON_MASS) # v = sqrt(2 * E / m)
 
         self.velocity_x = speed * math.cos(angle_rad)
         self.velocity_y = speed * math.sin(angle_rad)
@@ -38,14 +38,14 @@ class Electron:
         if dt <= 0.0:
             raise InvalidSimulationParameterError(f"Time step dt must be a positive number, got: {dt}")
 
-        self.x += self.velocity_x * dt + 0.5 * acceleration_x * (dt ** 2)
+        self.x += self.velocity_x * dt + 0.5 * acceleration_x * (dt ** 2) # xk = x0 + v0 * dt + 0.5 * a * dt^2
         self.y += self.velocity_y * dt + 0.5 * acceleration_y * (dt ** 2)
 
         self.velocity_x += acceleration_x * dt
         self.velocity_y += acceleration_y * dt
 
         speed_squared = self.velocity_x ** 2 + self.velocity_y ** 2
-        energy_j = 0.5 * ELECTRON_MASS * speed_squared
+        energy_j = 0.5 * ELECTRON_MASS * speed_squared # E = 0.5 * m * v^2
         self.kinetic_energy = energy_j / ELEMENTARY_CHARGE
 
     def deactivate(self) -> None:

@@ -22,7 +22,7 @@ class Metal:
         return self.work_function / PLANCK_CONST_EV
 
     def calc_threshold_wavelength(self) -> float:
-        return (PLANCK_CONST_SI * SPEED_OF_LIGHT) / self.work_function_j
+        return (PLANCK_CONST_SI * SPEED_OF_LIGHT) / self.work_function_j # l = h * c / EW
 
     def can_emit(self, photon_energy_ev: float) -> bool:
         return photon_energy_ev + ENERGY_TOLERANCE_EV >= self.work_function
